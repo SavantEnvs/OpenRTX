@@ -1,0 +1,10 @@
+project: savantenvs/OpenRTX
+target: fuzz-eeep
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-eeep/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_eeep
+    libfuzzer: true
+    timeout: 5

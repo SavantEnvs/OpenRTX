@@ -1,0 +1,10 @@
+project: savantenvs/OpenRTX
+target: fuzz-m17-demod
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-m17-demod/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_m17_demod
+    libfuzzer: true
+    timeout: 5

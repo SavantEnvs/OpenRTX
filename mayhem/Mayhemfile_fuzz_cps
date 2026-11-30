@@ -1,0 +1,10 @@
+project: savantenvs/OpenRTX
+target: fuzz-cps
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-cps/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cps
+    libfuzzer: true
+    timeout: 5

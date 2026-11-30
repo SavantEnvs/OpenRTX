@@ -1,0 +1,10 @@
+project: savantenvs/OpenRTX
+target: fuzz-gps-nmea
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-gps-nmea/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_gps_nmea
+    libfuzzer: true
+    timeout: 5
